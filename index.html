@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Interactivo de SQL</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span class="material-icons-outlined logo-icon">storage</span>
+                <h2>Intro SQL</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <ul>
+                    <li class="menu-item active" data-tema="1">
+                        <span class="menu-number">01</span>
+                        <span class="menu-text">Intro BD Relacional</span>
+                    </li>
+                    <li class="menu-item" data-tema="2">
+                        <span class="menu-number">02</span>
+                        <span class="menu-text">Diseño de Base de Datos</span>
+                    </li>
+                    <li class="menu-item" data-tema="3">
+                        <span class="menu-number">03</span>
+                        <span class="menu-text">Crear BD y tablas / Restricciones</span>
+                    </li>
+                    <li class="menu-item" data-tema="4">
+                        <span class="menu-number">04</span>
+                        <span class="menu-text">Modificar y eliminar Tablas</span>
+                    </li>
+                    <li class="menu-item" data-tema="5">
+                        <span class="menu-number">05</span>
+                        <span class="menu-text">Foreign key / Normalización</span>
+                    </li>
+                    <li class="menu-item" data-tema="6">
+                        <span class="menu-number">06</span>
+                        <span class="menu-text">Insertar Registros</span>
+                    </li>
+                    <li class="menu-item" data-tema="7">
+                        <span class="menu-number">07</span>
+                        <span class="menu-text">Eliminar Registros</span>
+                    </li>
+                    <li class="menu-item" data-tema="8">
+                        <span class="menu-number">08</span>
+                        <span class="menu-text">Actualizar Registros</span>
+                    </li>
+                    <li class="menu-item" data-tema="9">
+                        <span class="menu-number">09</span>
+                        <span class="menu-text">Seleccionar Registros</span>
+                    </li>
+                    <li class="menu-item" data-tema="10">
+                        <span class="menu-number">10</span>
+                        <span class="menu-text">Operadores lógicos y de comparación</span>
+                    </li>
+                    <li class="menu-item" data-tema="11">
+                        <span class="menu-number">11</span>
+                        <span class="menu-text">Order by / limit / Top</span>
+                    </li>
+                    <li class="menu-item" data-tema="12">
+                        <span class="menu-number">12</span>
+                        <span class="menu-text">Funciones de texto</span>
+                    </li>
+                    <li class="menu-item" data-tema="13">
+                        <span class="menu-number">13</span>
+                        <span class="menu-text">Funciones numéricas</span>
+                    </li>
+                    <li class="menu-item" data-tema="14">
+                        <span class="menu-number">14</span>
+                        <span class="menu-text">Manejo de Fechas y horas</span>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Diseño Web 2026</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1 id="current-title">1. Intro BD Relacional</h1>
+                <div class="badge">MySQL / MariaDB</div>
+            </header>
+
+           <section class="viewer-container">
+                <div class="image-wrapper">
+                    <img id="visual-guide" class="responsive-img" src="img/in.png" alt="Introducción a Bases de Datos Relacionales">
+                    <img id="visual-guide-2" class="responsive-img" src="img/1.png" alt="" style="display:none">
+
+                    <div id="dynamic-text-container" class="info-extra-container"></div>
+                    <div id="placeholder-card" class="placeholder-card hidden">
+                        <span class="material-icons-outlined placeholder-icon">auto_stories</span>
+                        <h3>Contenido del Tema</h3>
+                        <p id="placeholder-text">Infografía correspondiente a esta sección.</p>
+                    </div>
+                </div>
+            </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
